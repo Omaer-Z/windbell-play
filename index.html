@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+ <meta name="theme-color" content="#214e50">
+ <meta name="color-scheme" content="light">
+ <title>风铃原野 · 初心试炼</title>
+ <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23175558'/%3E%3Cpath d='M6 23Q9 18 9 13a7 7 0 1 1 14 0Q23 18 26 23Z' fill='%23ffdc85'/%3E%3Ccircle cx='16' cy='24' r='3' fill='%23ffdc85'/%3E%3C/svg%3E">
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="root">
+ <div id="scene" aria-hidden="true"><img id="backdrop" alt="" draggable="false"><div id="shade"></div></div>
+ <canvas id="game" aria-label="风铃原野战斗场地，WASD 或方向键移动，Q 和 E 施放技能，空格闪避，F 使用药水"></canvas>
+ <div id="title" hidden></div>
+ <div id="hud" hidden></div>
+ <div id="quick" hidden></div>
+ <div id="stick" hidden><i></i></div>
+ <div id="notice" role="status" aria-live="polite" hidden></div>
+ <div id="overlay" hidden></div>
+ <div id="loading"><div class="loading-mark"></div><span>风铃原野</span><small>正在整理行囊…</small></div>
+ <noscript>请允许浏览器运行 JavaScript 后重新打开。</noscript>
+</main>
+<!-- BUNDLE -->
+<script src="assets/atlas.js"></script>
+<script src="data.js"></script>
+<script src="battle.js"></script>
+<script src="view.js"></script>
+<script src="audio.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
